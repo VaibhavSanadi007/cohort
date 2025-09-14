@@ -7,11 +7,11 @@ authRouter.post('/register',async (req,res)=>{
   const user = await userModel.create({
     username,
     password
-  })
+  });
   res.status(201).json({
     message:"User created",
     user:user,
-  })
-})
+  });
+});
 
 export default authRouter;

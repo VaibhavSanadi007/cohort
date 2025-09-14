@@ -9,5 +9,5 @@ app.use('/auth',authRouter);
 app.use('/post',postRouter);
 
 app.listen('3000',()=>{
-  console.log("server success")
-})
+  console.log("server success");
+});

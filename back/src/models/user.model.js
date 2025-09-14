@@ -10,7 +10,7 @@ const userSchema = new mongoose.Schema({
     type:String,
 
   }
-})
+});
 
 const userModel = mongoose.model("user",userSchema);
 export default userModel;

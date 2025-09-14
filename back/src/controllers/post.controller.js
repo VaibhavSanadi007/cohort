@@ -5,7 +5,7 @@ import postModel from "../models/post.model.js";
 
 export async function createPostController(req,res){
   const file = req.file;
-  console.log("file =>",file)
+  console.log("file =>",file);
   const base64Image = Buffer.from(file.buffer).toString('base64');
 
   const caption = await generateCaption(base64Image);
@@ -16,12 +16,12 @@ export async function createPostController(req,res){
     image:result.url,
     user: req.user._id,
     
-  })
+  });
 
   res.status(201).json({
     message:"Post created successfully",
     post
-  })
+  });
 
 }
 

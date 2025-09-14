@@ -1,5 +1,5 @@
-import mongoose from "mongoose";
+// import mongoose from "mongoose";
 
-const connectDB = async ()=>{
-await mongoose.connect();
-}
+// const connectDB = async ()=>{
+// await mongoose.connect();
+// };
