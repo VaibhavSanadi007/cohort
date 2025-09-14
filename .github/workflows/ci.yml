@@ -17,17 +17,17 @@ jobs:
           node-version: 20
 
       - name: Install backend deps
-        working-directory: server
+        working-directory: back
         run: npm ci
 
       - name: Lint backend
-        working-directory: server
+        working-directory: back
         run: npm run lint -- --max-warnings=0
 
       - name: Install frontend deps
-        working-directory: client
+        working-directory: front
         run: npm ci
 
       - name: Lint frontend
-        working-directory: client
+        working-directory: front
         run: npm run lint -- --max-warnings=0
